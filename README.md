@@ -61,8 +61,8 @@ public/data/pacientes.json   # base local usada se a API estiver fora do ar
 **Local:** precisa do [Node.js](https://nodejs.org/) 20 ou superior.
 
 ```bash
-git clone https://github.com/pedromoreira427/pedromoreira-cardioia-portal.git
-cd pedromoreira-cardioia-portal
+git clone https://github.com/pedromoreira427/cardioia-portal-react.git
+cd cardioia-portal-react
 npm install
 npm run dev
 ```
