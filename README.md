@@ -1,22 +1,10 @@
-# CardioIA Portal (Fase 2, Ir Além 1)
+# CardioIA Portal: front-end React para cardiologia
 
-Interface web do CardioIA feita em **React + Vite**. Simula a rotina de um portal de diagnóstico em cardiologia: login, lista de pacientes, agendamento de consultas e um painel com métricas. Não tem back-end; os dados são simulados.
+**Portal web com login (JWT simulado), rotas protegidas, listagem de pacientes via API com fallback local, agendamento de consultas e dashboard, feito em React + Vite com CSS Modules responsivo.**
 
-## 👨‍🎓 Integrante
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![CSS Modules](https://img.shields.io/badge/CSS%20Modules-000000?style=flat-square&logo=cssmodules&logoColor=white)
 
-| Nome completo | RM |
-|---|---|
-| Pedro Gustavo França Moreira | 568262 |
-
-## 👩‍🏫 Professores
-
-- Tutor(a): Sabrina Otoni
-- Coordenador(a): André Godoi
-
-
-## 🎥 Vídeo de demonstração
-
-**Link (YouTube, não listado):** COLAR_LINK_AQUI
+[![Abrir no StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/pedromoreira427/cardioia-portal-react)
 
 ## ✨ Funcionalidades
 
@@ -56,7 +44,7 @@ public/data/pacientes.json   # base local usada se a API estiver fora do ar
 
 ## 🔧 Instalação e execução
 
-**Sem instalar nada:** [abrir no StackBlitz](https://stackblitz.com/github/pedromoreira427/pedromoreira-cardioia-portal) (roda no navegador).
+**Sem instalar nada:** [abrir no StackBlitz](https://stackblitz.com/github/pedromoreira427/cardioia-portal-react) (roda no navegador).
 
 **Local:** precisa do [Node.js](https://nodejs.org/) 20 ou superior.
 
@@ -76,3 +64,19 @@ Para gerar a versão de produção: `npm run build` e depois `npm run preview`.
 - Dados clínicos (idade, risco, pressão, frequência) são **simulados** a partir do id do usuário da API.
 - As consultas ficam salvas no localStorage do navegador.
 - Autenticação fake serve só para estudo. Em produção, o token é emitido e validado pelo servidor.
+
+---
+
+## 🎓 Contexto acadêmico
+
+Projeto do curso de Inteligência Artificial da FIAP (CardioIA, Fase 2, atividade extra "Ir Além 1").
+
+Tutora: Sabrina Otoni · Coordenador: André Godoi
+
+## 👤 Autor
+
+**Pedro Gustavo França Moreira** · [LinkedIn](https://www.linkedin.com/in/pedrogu-moreira) · [GitHub](https://github.com/pedromoreira427)
+
+## 📄 Licença
+
+Código sob licença [MIT](LICENSE).
